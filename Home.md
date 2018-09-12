@@ -2,19 +2,26 @@
 
 ## 1.	Composition du groupe 
 
-Loïc BIZOT, Amélie LUPO (NaXiBel), Julien MARIE, Alexandre MOUTOUH, Stéphane NATIVEL (Sleetag)
+Loïc BIZOT 
+
+Amélie LUPO (NaXiBel) 
+
+Julien MARIE 
+
+Alexandre MOUTOUH 
+
+Stéphane NATIVEL (Sleetag)
 
 
 
 ## 2.	Méthode de gestion de projet
 
-Méthode agile avec des sprints avec SCRUM. 
+Méthode agile avec SCRUM. 
 
 ## 3.	Technologies utilisées
 
-**Analyse des images :** OpenCV
-**Restitution graphique de l’application :** OpenGL (Unity si possible)
-**IHM :** si openGL Qt, si Unity Unity. 
+**Analyse des images : OpenCV
+**Rendu visuel de l’application et IHM : Unity
 
 ## 4.	Définition des tâches
 
