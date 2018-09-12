@@ -9,8 +9,9 @@ Threads : posix
 * Ajouter le dossier bin aux $PATH
 
 # Opencv (3.4.3)
+Télécharger l'exécutable OpenCV sur https://opencv.org/releases.html
+
 Suivre le tutoriel suivant : https://computingabdn.com/softech/compile-opencv-in-windows-using-mingw/
 
-WinPack
 
 # CMake
