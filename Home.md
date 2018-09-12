@@ -20,8 +20,9 @@ Méthode agile avec SCRUM.
 
 ## 3.	Technologies utilisées
 
-**Analyse des images : OpenCV
-**Rendu visuel de l’application et IHM : Unity
+Analyse des images : OpenCV
+
+Rendu visuel de l’application et IHM : Unity
 
 ## 4.	Définition des tâches
 
