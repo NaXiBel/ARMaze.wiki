@@ -10,6 +10,7 @@ Threads : posix
 
 # Opencv (3.4.3)
 Suivre le tutoriel suivant : https://computingabdn.com/softech/compile-opencv-in-windows-using-mingw/
+
 WinPack
 
 # CMake
