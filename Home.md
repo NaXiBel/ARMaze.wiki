@@ -30,6 +30,7 @@ Méthode agile avec des sprints avec SCRUM.
 ## 5.	Répartition des tâches 
 
 **Analyse d’image :** Loïc, Amélie, Julien
+
 **Rendu graphique :** Alexandre, Stéphane
 
 ## 6.	Les règles
