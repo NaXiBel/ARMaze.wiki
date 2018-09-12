@@ -1,14 +1,16 @@
 # Mingw
+Lien : https://sourceforge.net/projects/mingw-w64/files/latest/download
 
-https://sourceforge.net/projects/mingw-w64/files/latest/download
+Installer
 
-Installer (choisir posix et 86_64)
+Architecture : x86_64
+
+Threads : posix
 
 Ajouter le dossier bin aux $PATH
 
-Suivre le tutoriel suivant : https://computingabdn.com/softech/compile-opencv-in-windows-using-mingw/
-
 # Opencv (3.4.3)
+Suivre le tutoriel suivant : https://computingabdn.com/softech/compile-opencv-in-windows-using-mingw/
 WinPack
 
 # CMake
