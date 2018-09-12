@@ -2,7 +2,9 @@
 
 ## 1.	Composition du groupe 
 
-Loïc BIZOT, Amélie LUPO, Julien MARIE, Alexandre MOUTOUH, Stéphane NATIVEL 
+Loïc BIZOT, Amélie LUPO (NaXiBel), Julien MARIE, Alexandre MOUTOUH, Stéphane NATIVEL (Sleetag)
+
+
 
 ## 2.	Méthode de gestion de projet
 
