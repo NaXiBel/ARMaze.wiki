@@ -14,6 +14,8 @@ Installer CMake (https://cmake.org/download/)
 # Opencv (3.4.3)
 Télécharger l'exécutable OpenCV sur https://opencv.org/releases.html
 
+# Compiler la bibliothèque pour le compilateur mingw avec CMake
+
 Suivre le tutoriel suivant : https://computingabdn.com/softech/compile-opencv-in-windows-using-mingw/
 
 Le suivre jusqu'au (3) inclus du Step-by-step makefile generation procedure with CMake.
@@ -33,6 +35,8 @@ Ensuite se positionner dans le dossier release et entrez la commande suivante :
 La compilation devrait durer une dizaine à une vingtaine de minutes.
 
 Une fois cela fait, allez dans les Variables d'environnement windows, ajouter au Path un nouveau chemin pointant vers _[chemin opencv]/release/bin_. 
+
+# Compiler un fichier test
 
 Ensuite faire un fichier test avec un code opencv de base. 
 
