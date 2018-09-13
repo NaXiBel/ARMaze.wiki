@@ -1,4 +1,6 @@
-[Télécharger opencv](https://sourceforge.net/projects/opencvlibrary/files/opencv-win/) version 3.4.3
+Télécharger OpenCV https://sourceforge.net/projects/opencvlibrary/files/opencv-win/
+
+(version utilisée 3.4.3)
 
 Extraire les fichiers / installer. 
 
