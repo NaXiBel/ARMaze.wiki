@@ -1,4 +1,5 @@
-# Effectué
+# Compte rendu du jeudi 13 septembre 2018
+## Effectué
 
 * Spécification des tâches et ajout d'améliorations future [ici](https://trello.com/b/k4qc3oJA/armaze)
 
@@ -10,7 +11,7 @@
 
 * Début de la détection des contours
 
-# Prévision
+## Prévision
 * Notation des tâches à réaliser
 * Spécifications des règles du projet
 * Début du sprint de développement 
