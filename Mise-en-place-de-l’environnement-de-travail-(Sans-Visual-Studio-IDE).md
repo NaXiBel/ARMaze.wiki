@@ -26,7 +26,7 @@ Une fois la configuration achevée (après qu'on ait appuyé sur _**"configure"*
 * WITH_IPP & WITH_TBB & WITH_MFMS décochés
 * CMAKE_INSTALL_PREFIX = [chemin absolu du dossier release, par exemple : D:/opencv/opencv-3.1.0/release/]
 
-Ensuite réappuyer sur _**"Configure"**_ et ensuite _**"Generate"**_
+Ensuite réappuyer sur _**"Configure"**_ puis _**"Generate"**_
 
 Ensuite se positionner dans le dossier release et entrez la commande suivante : 
 
@@ -38,7 +38,7 @@ Une fois cela fait, allez dans les Variables d'environnement windows, ajouter au
 
 # Compiler un fichier test
 
-Ensuite faire un fichier test avec un code opencv de base. 
+Ecrire un fichier de test avec un code opencv de base. 
 
 La commande pour compiler est la suivante : 
 
