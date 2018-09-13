@@ -8,6 +8,7 @@ Extraire les fichiers / installer.
 Copier les dll suivantes dans le dossier projet : 
 * _opencv\build\x64\vc15\bin\opencv_world343.dll_ 
 * _opencv\build\x64\vc15\bin\opencv_world343d.dll_ 
+
 Copier les lib suivantes dans le dossier projet : 
 * _opencv\build\x64\vc15\lib\opencv_world343.lib_ 
 * _opencv\build\x64\vc15\lib\opencv_world343d.lib_ 
