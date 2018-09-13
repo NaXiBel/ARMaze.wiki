@@ -32,7 +32,7 @@ Ensuite se positionner dans le dossier release et entrez la commande suivante :
 
 `mingw32-make -j4`
 
-La compilation devrait durer une dizaine à une vingtaine de minutes.
+La compilation devrait prendre entre une dizaine et une vingtaine de minutes.
 
 Une fois cela fait, allez dans les Variables d'environnement windows, ajouter au Path un nouveau chemin pointant vers _[chemin opencv]/release/bin_. 
 
