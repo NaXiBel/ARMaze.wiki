@@ -1,0 +1,1 @@
+Le projet se déploie sur les plateformes windows, mac et linux.
