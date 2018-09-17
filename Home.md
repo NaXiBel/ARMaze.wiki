@@ -1,1 +1,1 @@
-Welcome to the ARMaze wiki!
+Welcome to the ARMaze wiki! :)
