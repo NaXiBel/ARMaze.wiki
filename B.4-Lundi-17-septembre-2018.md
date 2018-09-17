@@ -1,4 +1,4 @@
-# Compte rendu du lundi 14 septembre 2018
+# Compte rendu du lundi 17 septembre 2018
 
 Benjamin Betti nous a rejoint !
 Il se charge actuellement de la transformée de Hough afin de détecter les bords de la feuille.
