@@ -13,6 +13,6 @@
   * Obtenu : Rotation/Transformation des vecteurs normaux
 
 * Autre
-  * Début de l'ecriture de la machine état du projet (coté c#)
+  * Début de l'écriture de la machine état du projet (coté c#)
 
 Plus de details disponible sur le Trello [ici](https://trello.com/b/k4qc3oJA/armaze)
