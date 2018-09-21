@@ -13,3 +13,6 @@
   * Génération des objets détectés sous unity
 * Une fois l'initialisation réalisée, on ne récupère que l'orientation de la feuille pour bouger la balle
 * Fin de la partie lorsque l'utilisateur est arrivé au point final
+
+* Les obstacles du labyrinthe ne touchent pas le contour de la feuille
+
