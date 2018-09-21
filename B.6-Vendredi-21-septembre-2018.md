@@ -11,6 +11,7 @@
 * Analyse d'image
   * Détection des différents éléments
   * Obtenu : Rotation/Transformation des vecteurs normaux
+    * Création de la DLL associée
 
 * Autre
   * Début de l'écriture de la machine état du projet (coté c#)
